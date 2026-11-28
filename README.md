@@ -119,4 +119,4 @@ This project strengthened my understanding of MySQL and its applications in data
 
 ---
 
-<h2 align="center"><strong>👩‍💻 PROJECT BY</strong></h2><h2 align="center"><strong>JANANI MCA</strong></h2><p align="center"><strong>E-LEARNING PLATFORM ANALYSIS USING MYSQL</strong></p>
+<h2 align="center"><strong>👩‍💻 PROJECT BY</strong></h2><h2 align="center"><strong>JANANI S</strong></h2><p align="center"><strong>E-LEARNING PLATFORM ANALYSIS USING MYSQL</strong></p>
