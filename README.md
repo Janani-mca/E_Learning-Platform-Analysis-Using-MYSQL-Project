@@ -1,6 +1,6 @@
 📚 E-LEARNING PLATFORM ANALYSIS USING MYSQL
 
-Exploring Learner Behaviour, Course Information and Purchase Trends Through SQL Analysis
+EXPLORING LEARNER BEHAVIOUR, COURSE INFORMATION AND PURCHASE TRENDS THROUGH SQL ANALYSIS
 
 <p align="center">
 <img src="https://img.shields.io/badge/TOOL-MYSQL-blue?style=for-the-badge">
@@ -12,26 +12,26 @@ Exploring Learner Behaviour, Course Information and Purchase Trends Through SQL 
 
 This project focuses on analyzing an E-Learning Platform database using MySQL. The database contains information about learners, courses, and purchases.
 
-The main objective is to explore relationships between learners and courses, understand purchase activities, and extract meaningful insights using SQL queries.
+The main objective is to understand learner activities, course information, and purchase patterns through SQL queries and database analysis.
 
 ---
 
 ❓ PROBLEM STATEMENT
 
-An E-Learning Platform generates data related to learners, available courses, and course purchases. Organizing and analyzing these records helps understand learner activities and course purchase patterns.
+An E-Learning Platform manages information about learners, available courses, and course purchases. Analyzing these records helps understand the relationships between learners and courses.
 
-This project uses MySQL to manage, retrieve, and analyze database information through SQL queries and JOIN operations.
+This project uses MySQL to organize, retrieve, and analyze database information using SQL queries and JOIN operations.
 
 ---
 
 🎯 PROJECT OBJECTIVES
 
-- To create and manage a relational database using MySQL.
-- To understand relationships between multiple tables.
-- To retrieve and manipulate data using SQL commands.
-- To perform different types of JOIN operations.
-- To analyze learner and course purchase information.
-- To answer analytical questions using SQL queries.
+- DATABASE CREATION: Create and manage a relational database.
+- TABLE MANAGEMENT: Create tables and establish relationships.
+- DATA INSERTION: Insert records into database tables.
+- DATA RETRIEVAL: Retrieve information using SQL queries.
+- JOIN OPERATIONS: Combine information from multiple tables.
+- DATA ANALYSIS: Extract useful information through analytical queries.
 
 ---
 
@@ -41,31 +41,29 @@ The project consists of three main tables:
 
 1. LEARNERS TABLE
 
-Stores information about learners.
+Stores information about learners registered on the platform.
 
 2. COURSES TABLE
 
-Stores information about available courses.
+Stores information about the courses available on the platform.
 
 3. PURCHASES TABLE
 
-Stores information about course purchases.
-
-🔗 TABLE RELATIONSHIPS
-
-The three tables are connected using relational keys to retrieve related information through SQL JOIN operations.
+Stores information about course purchases made by learners.
 
 ---
 
 🛠️ TOOLS AND TECHNOLOGIES USED
 
-- MySQL – Database management and querying.
-- MySQL Workbench – Writing and executing SQL queries.
-- SQL – Data retrieval, manipulation and analysis.
+- MYSQL: Database management and querying.
+- MYSQL WORKBENCH: Writing and executing SQL queries.
+- SQL: Data retrieval, manipulation, and analysis.
 
 ---
 
 💻 SQL CONCEPTS USED
+
+The following SQL concepts were implemented:
 
 - CREATE DATABASE
 - CREATE TABLE
@@ -74,51 +72,91 @@ The three tables are connected using relational keys to retrieve related informa
 - WHERE
 - ORDER BY
 - GROUP BY
-- Aggregate Functions
+- AGGREGATE FUNCTIONS
+- PRIMARY KEY
+- FOREIGN KEY
 - INNER JOIN
 - LEFT JOIN
 - RIGHT JOIN
 
 ---
 
+🔗 SQL JOIN OPERATIONS
+
+1. INNER JOIN
+
+Retrieves matching records from both connected tables.
+
+2. LEFT JOIN
+
+Retrieves all records from the left table and matching records from the right table.
+
+3. RIGHT JOIN
+
+Retrieves all records from the right table and matching records from the left table.
+
+---
+
 📊 DATA ANALYSIS
 
-The project includes SQL-based analysis to understand the relationships and activities within the E-Learning Platform.
+SQL queries were used to explore the E-Learning Platform database and retrieve meaningful information.
 
 KEY AREAS OF ANALYSIS
 
-1. Learner Information Analysis
-2. Course Information Analysis
-3. Purchase Information Analysis
-4. Data Retrieval Using JOIN Operations
-5. Analytical Queries
+- LEARNER INFORMATION ANALYSIS
+- COURSE INFORMATION ANALYSIS
+- PURCHASE INFORMATION ANALYSIS
+- TABLE RELATIONSHIP ANALYSIS
+- SQL-BASED ANALYTICAL QUERIES
 
 📈 ANALYTICAL QUESTIONS
 
-A total of five analytical questions were explored using SQL queries to extract useful information from the database.
+Five analytical questions were explored using SQL queries to understand the database and retrieve useful information.
 
 ---
 
 📸 PROJECT SCREENSHOTS
 
-Screenshots of database creation, table structures, SQL queries, JOIN operations, and analytical query results will be included in this section.
+The following screenshots demonstrate the implementation and execution of the project:
+
+- DATABASE CREATION
+- TABLE CREATION
+- TABLE STRUCTURES
+- LEARNER RECORDS
+- COURSE RECORDS
+- PURCHASE RECORDS
+- INNER JOIN RESULTS
+- LEFT JOIN RESULTS
+- RIGHT JOIN RESULTS
+- ANALYTICAL QUERY RESULTS
 
 ---
 
 📁 PROJECT FILES
 
 - README.md – Project Documentation
-- E_Learning_Platform.sql – SQL Source Code
-- Project_Report.pdf – Project Summary Report
-- Screenshots/ – SQL Execution and Result Screenshots
+- SQL FILE – MySQL Source Code
+- PROJECT REPORT – Project Summary
+- SCREENSHOTS – SQL Execution and Query Results
 
 ---
 
-✅ CONCLUSION
+🎓 LEARNING OUTCOMES
+
+- RELATIONAL DATABASE MANAGEMENT
+- MYSQL DATABASE CREATION
+- SQL QUERY WRITING
+- PRIMARY AND FOREIGN KEYS
+- SQL JOIN OPERATIONS
+- DATA RETRIEVAL AND ANALYSIS
+
+---
+
+🏁 CONCLUSION
 
 This project provided practical experience in relational database management and SQL-based data analysis.
 
-By working with learner, course, and purchase tables, I gained hands-on experience in database creation, data retrieval, JOIN operations, and analytical querying.
+By working with learner, course, and purchase information, I gained hands-on experience in database creation, data retrieval, JOIN operations, and analytical querying.
 
 This project strengthened my understanding of MySQL and its applications in data analysis.
 
@@ -128,4 +166,4 @@ This project strengthened my understanding of MySQL and its applications in data
 
 JANANI MCA
 
-E-Learning Platform Analysis Using MySQL
+E-LEARNING PLATFORM ANALYSIS USING MYSQL
