@@ -1,32 +1,24 @@
-📚 E-LEARNING PLATFORM ANALYSIS USING MYSQL
+<h1 align="center"><strong>📚 E-LEARNING PLATFORM ANALYSIS USING MYSQL</strong></h1>
 
-EXPLORING LEARNER BEHAVIOUR, COURSE INFORMATION AND PURCHASE TRENDS THROUGH SQL ANALYSIS
-
-<p align="center">
+<h3 align="center"><strong>EXPLORING LEARNER BEHAVIOUR, COURSE INFORMATION AND PURCHASE TRENDS THROUGH SQL ANALYSIS</strong></h3><p align="center">
 <img src="https://img.shields.io/badge/TOOL-MYSQL-blue?style=for-the-badge">
 <img src="https://img.shields.io/badge/DOMAIN-DATA%20ANALYSIS-green?style=for-the-badge">
 <img src="https://img.shields.io/badge/FOCUS-E--LEARNING-orange?style=for-the-badge">
 </p>---
 
-📌 PROJECT OVERVIEW
-
-This project focuses on analyzing an E-Learning Platform database using MySQL. The database contains information about learners, courses, and purchases.
+<h2><strong>📌 PROJECT OVERVIEW</strong></h2>This project focuses on analyzing an E-Learning Platform database using MySQL. The database contains information about learners, courses, and purchases.
 
 The main objective is to understand learner activities, course information, and purchase patterns through SQL queries and database analysis.
 
 ---
 
-❓ PROBLEM STATEMENT
+<h2><strong>❓ PROBLEM STATEMENT</strong></h2>An E-Learning Platform maintains information about learners, available courses, and course purchases. Analyzing these records helps understand learner activities and the relationship between learners and courses.
 
-An E-Learning Platform manages information about learners, available courses, and course purchases. Analyzing these records helps understand the relationships between learners and courses.
-
-This project uses MySQL to organize, retrieve, and analyze database information using SQL queries and JOIN operations.
+This project uses MySQL to organize, retrieve, and analyze database information using SQL queries.
 
 ---
 
-🎯 PROJECT OBJECTIVES
-
-- DATABASE CREATION: Create and manage a relational database.
+<h2><strong>🎯 PROJECT OBJECTIVES</strong></h2>- DATABASE CREATION: Create and manage a relational database.
 - TABLE MANAGEMENT: Create tables and establish relationships.
 - DATA INSERTION: Insert records into database tables.
 - DATA RETRIEVAL: Retrieve information using SQL queries.
@@ -35,37 +27,23 @@ This project uses MySQL to organize, retrieve, and analyze database information 
 
 ---
 
-🗂️ DATABASE STRUCTURE
+<h2><strong>🗂️ DATABASE STRUCTURE</strong></h2>The project consists of three main tables:
 
-The project consists of three main tables:
+<h3><strong>1. LEARNERS TABLE</strong></h3>Stores information about learners registered on the platform.
 
-1. LEARNERS TABLE
+<h3><strong>2. COURSES TABLE</strong></h3>Stores information about courses available on the platform.
 
-Stores information about learners registered on the platform.
-
-2. COURSES TABLE
-
-Stores information about the courses available on the platform.
-
-3. PURCHASES TABLE
-
-Stores information about course purchases made by learners.
+<h3><strong>3. PURCHASES TABLE</strong></h3>Stores information about course purchases made by learners.
 
 ---
 
-🛠️ TOOLS AND TECHNOLOGIES USED
-
-- MYSQL: Database management and querying.
+<h2><strong>🛠️ TOOLS AND TECHNOLOGIES USED</strong></h2>- MYSQL: Database management and querying.
 - MYSQL WORKBENCH: Writing and executing SQL queries.
 - SQL: Data retrieval, manipulation, and analysis.
 
 ---
 
-💻 SQL CONCEPTS USED
-
-The following SQL concepts were implemented:
-
-- CREATE DATABASE
+<h2><strong>💻 SQL CONCEPTS USED</strong></h2>- CREATE DATABASE
 - CREATE TABLE
 - INSERT INTO
 - SELECT
@@ -81,80 +59,59 @@ The following SQL concepts were implemented:
 
 ---
 
-🔗 SQL JOIN OPERATIONS
+<h2><strong>🔗 SQL JOIN OPERATIONS</strong></h2><h3><strong>1. INNER JOIN</strong></h3>Retrieves matching records from both connected tables.
 
-1. INNER JOIN
+<h3><strong>2. LEFT JOIN</strong></h3>Retrieves all records from the left table and matching records from the right table.
 
-Retrieves matching records from both connected tables.
-
-2. LEFT JOIN
-
-Retrieves all records from the left table and matching records from the right table.
-
-3. RIGHT JOIN
-
-Retrieves all records from the right table and matching records from the left table.
+<h3><strong>3. RIGHT JOIN</strong></h3>Retrieves all records from the right table and matching records from the left table.
 
 ---
 
-📊 DATA ANALYSIS
+<h2><strong>📊 DATA ANALYSIS</strong></h2>SQL queries were used to explore the E-Learning Platform database and retrieve meaningful information.
 
-SQL queries were used to explore the E-Learning Platform database and retrieve meaningful information.
+<h3><strong>KEY AREAS OF ANALYSIS</strong></h3>- Learner Information Analysis
+- Course Information Analysis
+- Purchase Information Analysis
+- Table Relationship Analysis
+- SQL-Based Analytical Queries
 
-KEY AREAS OF ANALYSIS
-
-- LEARNER INFORMATION ANALYSIS
-- COURSE INFORMATION ANALYSIS
-- PURCHASE INFORMATION ANALYSIS
-- TABLE RELATIONSHIP ANALYSIS
-- SQL-BASED ANALYTICAL QUERIES
-
-📈 ANALYTICAL QUESTIONS
-
-Five analytical questions were explored using SQL queries to understand the database and retrieve useful information.
+<h3><strong>📈 ANALYTICAL QUESTIONS</strong></h3>Five analytical questions were explored using SQL queries to understand the database and retrieve useful information.
 
 ---
 
-📸 PROJECT SCREENSHOTS
+<h2><strong>📸 PROJECT SCREENSHOTS</strong></h2>This section showcases the practical implementation of the project, including:
 
-The following screenshots demonstrate the implementation and execution of the project:
-
-- DATABASE CREATION
-- TABLE CREATION
-- TABLE STRUCTURES
-- LEARNER RECORDS
-- COURSE RECORDS
-- PURCHASE RECORDS
-- INNER JOIN RESULTS
-- LEFT JOIN RESULTS
-- RIGHT JOIN RESULTS
-- ANALYTICAL QUERY RESULTS
+- Database Creation
+- Table Creation
+- Table Structures
+- Learner Records
+- Course Records
+- Purchase Records
+- INNER JOIN Results
+- LEFT JOIN Results
+- RIGHT JOIN Results
+- Analytical Query Results
 
 ---
 
-📁 PROJECT FILES
-
-- README.md – Project Documentation
-- SQL FILE – MySQL Source Code
-- PROJECT REPORT – Project Summary
-- SCREENSHOTS – SQL Execution and Query Results
-
----
-
-🎓 LEARNING OUTCOMES
-
-- RELATIONAL DATABASE MANAGEMENT
-- MYSQL DATABASE CREATION
-- SQL QUERY WRITING
-- PRIMARY AND FOREIGN KEYS
-- SQL JOIN OPERATIONS
-- DATA RETRIEVAL AND ANALYSIS
+<h2><strong>📁 PROJECT FILES</strong></h2>FILE NAME| DESCRIPTION
+README.md| Project Documentation
+SQL File| MySQL Source Code
+Project Report| Project Summary
+Screenshots| SQL Execution and Results
 
 ---
 
-🏁 CONCLUSION
+<h2><strong>🎓 LEARNING OUTCOMES</strong></h2>- Relational Database Management
+- MySQL Database Creation
+- SQL Query Writing
+- Primary and Foreign Keys
+- SQL JOIN Operations
+- Data Retrieval and Analysis
 
-This project provided practical experience in relational database management and SQL-based data analysis.
+---
+
+<h2><strong>🏁 CONCLUSION</strong></h2>This project provided practical experience in relational database management and SQL-based data analysis.
 
 By working with learner, course, and purchase information, I gained hands-on experience in database creation, data retrieval, JOIN operations, and analytical querying.
 
@@ -162,8 +119,4 @@ This project strengthened my understanding of MySQL and its applications in data
 
 ---
 
-👩‍💻 PROJECT BY
-
-JANANI MCA
-
-E-LEARNING PLATFORM ANALYSIS USING MYSQL
+<h2 align="center"><strong>👩‍💻 PROJECT BY</strong></h2><h2 align="center"><strong>JANANI MCA</strong></h2><p align="center"><strong>E-LEARNING PLATFORM ANALYSIS USING MYSQL</strong></p>
